@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VTlush - תלושי שכר לעסקים קטנים בחצי מחיר</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #28a745;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header & Logo */
+        header {
+            background-color: var(--white);
+            padding: 15px 5%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            direction: ltr;
+        }
+
+        .logo .check-v {
+            color: var(--secondary-color);
+            font-size: 32px;
+            margin-right: 2px;
+            transform: scaleX(1.2); /* Makes the V look more like a checkmark */
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px 5%;
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 300px;
+            margin-left: 40px;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .highlight-price {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: var(--white);
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        /* Form */
+        .hero-form {
+            flex: 0 1 400px;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .hero-form h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: var(--secondary-color);
+            color: var(--white);
+            border: none;
+            padding: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: #218838;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 50px 5%;
+            text-align: center;
+            background-color: var(--white);
+        }
+
+        .features h2 {
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-box {
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            background-color: var(--bg-color);
+        }
+
+        .feature-box h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* Savings Example Section */
+        .savings-banner {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 5%;
+        }
+
+        .savings-banner h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: var(--white);
+        }
+
+        @media(max-width: 768px) {
+            .hero {
+                flex-direction: column;
+            }
+            .hero-content {
+                margin-left: 0;
+                margin-bottom: 40px;
+                text-align: center;
+            }
+            .hero-form {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="check-v">✓</span>tlush
+        </div>
+        <div><strong>חצי מחיר, פי 2 שירות</strong></div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>הפקת תלושי שכר לעסקים קטנים.<br>בלי לשבור את הכיס.</h1>
+            <p>היום, עסקים קטנים משלמים בין 50 ל-80 ש"ח על כל תלוש שכר. אנחנו כאן כדי לשבור את השוק.</p>
+            <div class="highlight-price">רק 30 ש"ח לתלוש!</div>
+            <p><strong>למה לעבוד איתנו?</strong></p>
+            <ul style="list-style-position: inside; margin-bottom: 20px; line-height: 1.8;">
+                <li><strong>מחיר שקוף:</strong> 30 ש"ח לתלוש. גם לעסק קטן, גם לעובד אחד. בלי "צור קשר להצעת מחיר".</li>
+                <li><strong>שירות פרימיום:</strong> מנהל לקוח אישי שמוצמד אליך עם תקשורת זמינה ומהירה בוואטסאפ (לא אימיילים ולא בוטים!).</li>
+                <li><strong>טכנולוגיה חכמה:</strong> קולטים נתוני שכר מכל התוכנות במשק בצורה חלקה ומהירה.</li>
+            </ul>
+        </div>
+
+        <div class="hero-form">
+            <h3>השאירו פרטים ונחזור אליכם בוואטסאפ</h3>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="שם מלא / שם העסק" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="מספר טלפון (וואטסאפ)" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="כתובת אימייל" required>
+                </div>
+                <div class="form-group">
+                    <select name="employees" required>
+                        <option value="" disabled selected>כמה עובדים יש בעסק?</option>
+                        <option value="1-5">1-5 עובדים</option>
+                        <option value="6-15">6-15 עובדים</option>
+                        <option value="16-30">16-30 עובדים</option>
+                        <option value="31+">31+ עובדים</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">למעבר לשירות שחוסך כסף ➔</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="savings-banner">
+        <h2>בואו נדבר במספרים: כמה אתם הולכים לחסוך?</h2>
+        <p style="font-size: 1.2rem;">חברה של 10 עובדים שמשלמת היום 60 ש"ח לעובד (600 ש"ח בחודש),<br> <strong>תחסוך עם VTlush סך של 3,600 ש"ח בשנה!</strong></p>
+    </section>
+
+    <section class="features">
+        <h2>שקט נפשי למעסיק, באחריות.</h2>
+        <div class="features-grid">
+            <div class="feature-box">
+                <h3>מומחיות בדיני עבודה</h3>
+                <p>חישוב קפדני ומדויק של השכר בהתאם לחוקי ההעסקה, חקיקה חדשה, צווי הרחבה והסכמים אישיים, כדי למנוע טעויות ותביעות.</p>
+            </div>
+            <div class="feature-box">
+                <h3>טיפול מלא במוסדות</h3>
+                <p>הפקת דוחות חודשיים, הכנה ושידור טפסים לביטוח לאומי ומס הכנסה (כולל טפסי 126, 106, 101), וטיפול בהסדרים פנסיונים.</p>
+            </div>
+            <div class="feature-box">
+                <h3>הגנה מפני קנסות</h3>
+                <p>הכנת תלושי שכר באמצעות מומחים מעלה את הרמה המקצועית של התלושים ומגבירה את ההגנה על המעסיק מפני ביקורות וקנסות של משרד העבודה.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 VTlush.co.il - תלושי שכר לעסקים קטנים. כל הזכויות שמורות.</p>
+    </footer>
+
+</body>
+</html>
